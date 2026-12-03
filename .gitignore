@@ -1,0 +1,8 @@
+# Files git should NOT track (rebuilt, private, or junk)
+site/
+*.html
+*_backup_*.xlsx
+~$*.xlsx
+__pycache__/
+.claude/
+.DS_Store
